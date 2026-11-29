@@ -1,0 +1,1512 @@
+{
+  "generator": "wally-codewiki",
+  "language": "zh-CN",
+  "workspaceMode": "single-repo",
+  "generatedAt": "2026-11-29T14:52:22Z",
+  "commitHash": "36cf15cf4d6ecb72c6288c259d0286ead012941c",
+  "branch": "chore/wally-init-20261129-c72900",
+  "mode": "full",
+  "pageCount": 40,
+  "skippedHumanPages": [],
+  "driftWarnings": [],
+  "baselineNote": "FULL 生成，无既有 .wiki-meta.json 基线；源码树在已提交且干净的 HEAD 上完整扫描，.wally/docs/ 为本次生成产物而非基线源码，未提交内容不纳入基线声明。",
+  "pageOrder": [
+    "INDEX.md",
+    "architecture/acp-server.md",
+    "architecture/agent-runtime.md",
+    "architecture/backends-and-storage.md",
+    "architecture/cli.md",
+    "architecture/index.md",
+    "architecture/memory-and-teams.md",
+    "architecture/middleware-pipeline.md",
+    "architecture/module-dep-matrix.md",
+    "business/domain-models/core-entities.md",
+    "business/domain-models/index.md",
+    "business/index.md",
+    "business/workflow-agent-chat.md",
+    "business/workflow-memory-distillation.md",
+    "business/workflow-workspace-init.md",
+    "contracts/api-reference.md",
+    "contracts/api/cli-and-slash.md",
+    "contracts/api/public-and-acp.md",
+    "contracts/configuration.md",
+    "contracts/error-codes.md",
+    "integrations/downstream/deepagents-core.md",
+    "integrations/downstream/external-clients.md",
+    "integrations/downstream/llm-providers.md",
+    "integrations/downstream/mcp-servers.md",
+    "integrations/downstream/media-generation.md",
+    "integrations/downstream/object-storage.md",
+    "integrations/downstream/postgres.md",
+    "integrations/downstream/sandbox-backends.md",
+    "integrations/downstream/web-search.md",
+    "integrations/index.md",
+    "integrations/topology-and-mapping.md",
+    "operations/boundary.md",
+    "operations/deployment-and-runtime.md",
+    "operations/dev-and-test.md",
+    "operations/pitfalls-and-adr.md",
+    "operations/runbook-and-observability.md",
+    "overview/business-architecture.md",
+    "overview/callchain-panorama.md",
+    "overview/glossary.md",
+    "overview/system-architecture.md"
+  ],
+  "externalPages": [
+    {
+      "path": "apis/_template.md",
+      "reason": "SOP 专用 API 契约模板，wally-init 预置，无 8 键 codewiki YAML 头"
+    },
+    {
+      "path": "apis/index.md",
+      "reason": "SOP 专用 API 索引向导，wally-init 预置，无 8 键 codewiki YAML 头"
+    },
+    {
+      "path": "devops/env.md",
+      "reason": "SOP 专用开发环境向导（含 readiness: pending），非 codewiki 管理页"
+    },
+    {
+      "path": "devops/test-env-deploy.md",
+      "reason": "SOP 专用测试环境部署向导，非 codewiki 管理页"
+    },
+    {
+      "path": "integration_test/integration_test.md",
+      "reason": "SOP 第 05 阶段说明，非 codewiki 管理页"
+    },
+    {
+      "path": "sqls/README.md",
+      "reason": "SOP 专用库表文档向导，非 codewiki 管理页"
+    },
+    {
+      "path": "unittest/unittest.md",
+      "reason": "SOP 专用单元测试规范，非 codewiki 管理页"
+    }
+  ],
+  "filledSkeletons": [
+    "overview/system-architecture.md",
+    "integrations/index.md"
+  ],
+  "fileToDocs": {
+    ".github/workflows/auto-tag-on-release.yml": [
+      "operations/deployment-and-runtime.md"
+    ],
+    ".github/workflows/ci.yml": [
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    ".github/workflows/release.yml": [
+      "business/index.md",
+      "contracts/configuration.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    "Makefile": [
+      "contracts/configuration.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    "pyproject.toml": [
+      "integrations/downstream/deepagents-core.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    "src/octop_harness/__init__.py": [
+      "architecture/index.md",
+      "contracts/api-reference.md",
+      "contracts/api/public-and-acp.md"
+    ],
+    "src/octop_harness/acp/client.py": [
+      "integrations/downstream/mcp-servers.md"
+    ],
+    "src/octop_harness/acp/managed.py": [
+      "architecture/acp-server.md"
+    ],
+    "src/octop_harness/acp/mcp_servers.py": [
+      "integrations/downstream/mcp-servers.md"
+    ],
+    "src/octop_harness/acp/models.py": [
+      "architecture/acp-server.md",
+      "contracts/error-codes.md"
+    ],
+    "src/octop_harness/acp/permission_mode.py": [
+      "architecture/acp-server.md"
+    ],
+    "src/octop_harness/acp/server.py": [
+      "architecture/acp-server.md",
+      "business/index.md",
+      "contracts/api-reference.md",
+      "contracts/api/public-and-acp.md"
+    ],
+    "src/octop_harness/acp/service.py": [
+      "architecture/acp-server.md"
+    ],
+    "src/octop_harness/acp/session_index.py": [
+      "architecture/acp-server.md"
+    ],
+    "src/octop_harness/agent.py": [
+      "architecture/agent-runtime.md",
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "business/workflow-agent-chat.md",
+      "contracts/api/public-and-acp.md",
+      "integrations/downstream/deepagents-core.md",
+      "integrations/index.md",
+      "operations/dev-and-test.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_harness/backends/__init__.py": [
+      "architecture/backends-and-storage.md",
+      "architecture/module-dep-matrix.md",
+      "integrations/index.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_harness/backends/bwrap_shell.py": [
+      "integrations/downstream/sandbox-backends.md"
+    ],
+    "src/octop_harness/backends/cloud_storage_base.py": [
+      "architecture/backends-and-storage.md",
+      "integrations/downstream/object-storage.md"
+    ],
+    "src/octop_harness/backends/composite.py": [
+      "architecture/backends-and-storage.md"
+    ],
+    "src/octop_harness/backends/cos_backend.py": [
+      "integrations/downstream/object-storage.md"
+    ],
+    "src/octop_harness/backends/cube_sandbox.py": [
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/postgres.md",
+      "integrations/downstream/sandbox-backends.md"
+    ],
+    "src/octop_harness/backends/cube_workspace.py": [
+      "integrations/downstream/postgres.md",
+      "integrations/downstream/sandbox-backends.md"
+    ],
+    "src/octop_harness/backends/docker_sandbox.py": [
+      "integrations/downstream/sandbox-backends.md"
+    ],
+    "src/octop_harness/backends/local_shell.py": [
+      "integrations/downstream/sandbox-backends.md"
+    ],
+    "src/octop_harness/backends/obs_backend.py": [
+      "integrations/downstream/object-storage.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_harness/backends/opensandbox_sandbox.py": [
+      "integrations/downstream/sandbox-backends.md"
+    ],
+    "src/octop_harness/backends/oss_backend.py": [
+      "integrations/downstream/object-storage.md"
+    ],
+    "src/octop_harness/backends/postgres.py": [
+      "business/domain-models/index.md",
+      "integrations/downstream/postgres.md",
+      "operations/dev-and-test.md"
+    ],
+    "src/octop_harness/backends/probe.py": [
+      "architecture/backends-and-storage.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_harness/backends/s3_backend.py": [
+      "business/domain-models/index.md",
+      "integrations/downstream/object-storage.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_harness/backends/storage_errors.py": [
+      "architecture/backends-and-storage.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/object-storage.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_harness/backends/utils.py": [
+      "architecture/backends-and-storage.md"
+    ],
+    "src/octop_harness/backends/workspace.py": [
+      "architecture/backends-and-storage.md",
+      "business/workflow-workspace-init.md",
+      "overview/glossary.md"
+    ],
+    "src/octop_harness/builtin/_sync.py": [
+      "business/workflow-workspace-init.md",
+      "operations/boundary.md"
+    ],
+    "src/octop_harness/builtin/templates.py": [
+      "business/workflow-workspace-init.md"
+    ],
+    "src/octop_harness/builtin/tools/acp_runner.py": [
+      "integrations/downstream/external-clients.md"
+    ],
+    "src/octop_harness/builtin/tools/ask_user.py": [
+      "contracts/api/public-and-acp.md",
+      "integrations/downstream/external-clients.md"
+    ],
+    "src/octop_harness/builtin/tools/browser_use.py": [
+      "integrations/downstream/external-clients.md"
+    ],
+    "src/octop_harness/builtin/tools/current_time.py": [
+      "integrations/downstream/external-clients.md"
+    ],
+    "src/octop_harness/builtin/tools/desktop_screenshot.py": [
+      "integrations/downstream/external-clients.md"
+    ],
+    "src/octop_harness/builtin/tools/env_file.py": [
+      "integrations/downstream/external-clients.md"
+    ],
+    "src/octop_harness/builtin/tools/media_generation.py": [
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop_harness/builtin/tools/web_fetch.py": [
+      "integrations/downstream/external-clients.md"
+    ],
+    "src/octop_harness/builtin/tools/web_search/_registry.py": [
+      "integrations/downstream/web-search.md",
+      "integrations/index.md"
+    ],
+    "src/octop_harness/builtin/tools/web_search/brave.py": [
+      "integrations/downstream/web-search.md"
+    ],
+    "src/octop_harness/builtin/tools/web_search/deepseek.py": [
+      "integrations/downstream/web-search.md"
+    ],
+    "src/octop_harness/builtin/tools/web_search/google.py": [
+      "integrations/downstream/web-search.md"
+    ],
+    "src/octop_harness/builtin/tools/web_search/kimi.py": [
+      "integrations/downstream/web-search.md"
+    ],
+    "src/octop_harness/builtin/tools/web_search/searchfree.py": [
+      "integrations/downstream/web-search.md"
+    ],
+    "src/octop_harness/builtin/tools/web_search/tavily.py": [
+      "integrations/downstream/web-search.md"
+    ],
+    "src/octop_harness/builtin/tools/web_search/you.py": [
+      "integrations/downstream/web-search.md"
+    ],
+    "src/octop_harness/builtin/tools/web_search/yuanbao.py": [
+      "integrations/downstream/web-search.md"
+    ],
+    "src/octop_harness/cli/commands/agent_cmd.py": [
+      "architecture/cli.md",
+      "contracts/api-reference.md",
+      "contracts/api/cli-and-slash.md"
+    ],
+    "src/octop_harness/cli/commands/chat.py": [
+      "architecture/cli.md",
+      "contracts/api-reference.md",
+      "contracts/api/cli-and-slash.md"
+    ],
+    "src/octop_harness/cli/commands/config_cmd.py": [
+      "architecture/cli.md",
+      "contracts/api-reference.md",
+      "contracts/api/cli-and-slash.md"
+    ],
+    "src/octop_harness/cli/commands/init_cmd.py": [
+      "architecture/cli.md",
+      "business/workflow-workspace-init.md",
+      "contracts/api-reference.md",
+      "contracts/api/cli-and-slash.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "src/octop_harness/cli/commands/skill.py": [
+      "architecture/cli.md",
+      "contracts/api-reference.md",
+      "contracts/api/cli-and-slash.md"
+    ],
+    "src/octop_harness/cli/commands/update.py": [
+      "contracts/api-reference.md",
+      "contracts/api/cli-and-slash.md"
+    ],
+    "src/octop_harness/cli/config/loader.py": [
+      "operations/boundary.md"
+    ],
+    "src/octop_harness/cli/config/paths.py": [
+      "business/workflow-workspace-init.md"
+    ],
+    "src/octop_harness/cli/main.py": [
+      "architecture/cli.md",
+      "contracts/api-reference.md",
+      "contracts/api/cli-and-slash.md"
+    ],
+    "src/octop_harness/cli/repl/commands.py": [
+      "contracts/api-reference.md",
+      "contracts/api/cli-and-slash.md"
+    ],
+    "src/octop_harness/cli/repl/loop.py": [
+      "architecture/cli.md"
+    ],
+    "src/octop_harness/cli/repl/slash_router.py": [
+      "architecture/cli.md"
+    ],
+    "src/octop_harness/compaction.py": [
+      "architecture/index.md",
+      "integrations/downstream/deepagents-core.md"
+    ],
+    "src/octop_harness/config/__init__.py": [
+      "business/domain-models/core-entities.md",
+      "business/domain-models/index.md",
+      "contracts/configuration.md",
+      "integrations/downstream/media-generation.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_harness/config/env.py": [
+      "contracts/configuration.md",
+      "integrations/downstream/llm-providers.md"
+    ],
+    "src/octop_harness/context_usage.py": [
+      "architecture/index.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_harness/decision/client.py": [
+      "integrations/downstream/llm-providers.md"
+    ],
+    "src/octop_harness/init.py": [
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "business/workflow-workspace-init.md",
+      "overview/business-architecture.md"
+    ],
+    "src/octop_harness/llm/factory.py": [
+      "architecture/module-dep-matrix.md",
+      "integrations/downstream/llm-providers.md",
+      "integrations/index.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_harness/llm/http_timeout.py": [
+      "integrations/downstream/llm-providers.md"
+    ],
+    "src/octop_harness/llm/invoke_helpers.py": [
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_harness/llm/session_header.py": [
+      "integrations/downstream/llm-providers.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop_harness/manager.py": [
+      "architecture/agent-runtime.md",
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "business/workflow-agent-chat.md",
+      "contracts/api/public-and-acp.md",
+      "integrations/index.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_harness/mcp.py": [
+      "architecture/module-dep-matrix.md",
+      "integrations/downstream/mcp-servers.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_harness/mcp_client.py": [
+      "architecture/index.md",
+      "contracts/api/public-and-acp.md",
+      "integrations/downstream/mcp-servers.md"
+    ],
+    "src/octop_harness/media/errors.py": [
+      "contracts/error-codes.md"
+    ],
+    "src/octop_harness/media/http.py": [
+      "contracts/error-codes.md",
+      "integrations/downstream/media-generation.md"
+    ],
+    "src/octop_harness/media/models.py": [
+      "business/domain-models/core-entities.md",
+      "integrations/downstream/media-generation.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop_harness/media/providers/dashscope.py": [
+      "integrations/downstream/media-generation.md"
+    ],
+    "src/octop_harness/media/providers/minimax.py": [
+      "integrations/downstream/media-generation.md"
+    ],
+    "src/octop_harness/media/providers/volcengine.py": [
+      "integrations/downstream/media-generation.md"
+    ],
+    "src/octop_harness/media/registry.py": [
+      "integrations/index.md"
+    ],
+    "src/octop_harness/memory/checkpoint_activity.py": [
+      "architecture/memory-and-teams.md",
+      "business/workflow-memory-distillation.md",
+      "integrations/downstream/postgres.md"
+    ],
+    "src/octop_harness/memory/llm_client.py": [
+      "architecture/memory-and-teams.md",
+      "business/workflow-memory-distillation.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_harness/memory/runtime.py": [
+      "architecture/memory-and-teams.md",
+      "business/workflow-memory-distillation.md"
+    ],
+    "src/octop_harness/memory/store.py": [
+      "architecture/memory-and-teams.md",
+      "business/domain-models/index.md"
+    ],
+    "src/octop_harness/messages.py": [
+      "architecture/index.md"
+    ],
+    "src/octop_harness/middleware/bootstrap.py": [
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_harness/middleware/checkpoint_backup.py": [
+      "architecture/memory-and-teams.md",
+      "business/workflow-memory-distillation.md",
+      "contracts/configuration.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_harness/middleware/conversation_mode.py": [
+      "architecture/middleware-pipeline.md",
+      "business/workflow-agent-chat.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop_harness/middleware/decision.py": [
+      "architecture/middleware-pipeline.md"
+    ],
+    "src/octop_harness/middleware/filesystem_guard.py": [
+      "architecture/middleware-pipeline.md"
+    ],
+    "src/octop_harness/middleware/memory.py": [
+      "business/index.md",
+      "business/workflow-memory-distillation.md",
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_harness/middleware/memory_recall.py": [
+      "business/workflow-memory-distillation.md"
+    ],
+    "src/octop_harness/middleware/model_router.py": [
+      "architecture/middleware-pipeline.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_harness/middleware/peer.py": [
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_harness/middleware/pii.py": [
+      "architecture/middleware-pipeline.md"
+    ],
+    "src/octop_harness/middleware/runtime.py": [
+      "overview/system-architecture.md"
+    ],
+    "src/octop_harness/middleware/summarization_limits.py": [
+      "architecture/middleware-pipeline.md",
+      "contracts/configuration.md",
+      "integrations/downstream/deepagents-core.md"
+    ],
+    "src/octop_harness/middleware/tool_search.py": [
+      "architecture/middleware-pipeline.md"
+    ],
+    "src/octop_harness/observability/langfuse.py": [
+      "integrations/downstream/external-clients.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_harness/observability/logging.py": [
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_harness/plugins/loader.py": [
+      "operations/boundary.md"
+    ],
+    "src/octop_harness/protocols/__init__.py": [
+      "architecture/module-dep-matrix.md",
+      "contracts/api-reference.md",
+      "contracts/api/public-and-acp.md",
+      "operations/boundary.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_harness/protocols/langgraph.py": [
+      "business/domain-models/core-entities.md",
+      "business/workflow-agent-chat.md",
+      "contracts/configuration.md",
+      "integrations/downstream/deepagents-core.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md"
+    ],
+    "src/octop_harness/providers/api.py": [
+      "architecture/index.md"
+    ],
+    "src/octop_harness/providers/provider_template.json": [
+      "contracts/configuration.md",
+      "integrations/downstream/llm-providers.md",
+      "operations/boundary.md"
+    ],
+    "src/octop_harness/registry.py": [
+      "architecture/agent-runtime.md",
+      "business/domain-models/core-entities.md",
+      "business/domain-models/index.md",
+      "business/workflow-agent-chat.md",
+      "overview/glossary.md"
+    ],
+    "src/octop_harness/request.py": [
+      "architecture/agent-runtime.md",
+      "business/domain-models/core-entities.md",
+      "business/domain-models/index.md",
+      "business/workflow-agent-chat.md",
+      "contracts/api/public-and-acp.md",
+      "contracts/error-codes.md",
+      "integrations/topology-and-mapping.md",
+      "overview/business-architecture.md",
+      "overview/glossary.md"
+    ],
+    "src/octop_harness/runtime_env.py": [
+      "architecture/index.md",
+      "contracts/configuration.md",
+      "integrations/downstream/mcp-servers.md",
+      "integrations/downstream/sandbox-backends.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "src/octop_harness/security/models.py": [
+      "overview/business-architecture.md"
+    ],
+    "src/octop_harness/slash/core.py": [
+      "contracts/api/cli-and-slash.md"
+    ],
+    "src/octop_harness/slash/handlers.py": [
+      "contracts/api-reference.md",
+      "contracts/api/cli-and-slash.md"
+    ],
+    "src/octop_harness/subagents/loader.py": [
+      "operations/pitfalls-and-adr.md"
+    ],
+    "src/octop_harness/teams/inbox.py": [
+      "architecture/memory-and-teams.md",
+      "business/domain-models/core-entities.md"
+    ],
+    "src/octop_harness/teams/processor.py": [
+      "architecture/memory-and-teams.md"
+    ],
+    "src/octop_harness/usage.py": [
+      "architecture/index.md"
+    ],
+    "tests/test_agent.py": [
+      "operations/dev-and-test.md"
+    ],
+    "tests/test_web_search_tools.py": [
+      "operations/dev-and-test.md"
+    ]
+  },
+  "repoDeps": [],
+  "moduleTree": [
+    {
+      "page": "architecture/acp-server.md",
+      "sourcePaths": [
+        "src/octop_harness/acp/server.py",
+        "src/octop_harness/acp/service.py",
+        "src/octop_harness/acp/models.py",
+        "src/octop_harness/acp/session_index.py",
+        "src/octop_harness/acp/permission_mode.py",
+        "src/octop_harness/acp/managed.py"
+      ],
+      "dependsOn": [
+        "contracts/api/public-and-acp.md",
+        "architecture/index.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "architecture/agent-runtime.md",
+      "sourcePaths": [
+        "src/octop_harness/agent.py",
+        "src/octop_harness/manager.py",
+        "src/octop_harness/registry.py",
+        "src/octop_harness/request.py"
+      ],
+      "dependsOn": [
+        "architecture/index.md",
+        "contracts/api/public-and-acp.md"
+      ],
+      "usedBy": [
+        "architecture/acp-server.md",
+        "architecture/cli.md"
+      ]
+    },
+    {
+      "page": "architecture/backends-and-storage.md",
+      "sourcePaths": [
+        "src/octop_harness/backends/__init__.py",
+        "src/octop_harness/backends/workspace.py",
+        "src/octop_harness/backends/cloud_storage_base.py",
+        "src/octop_harness/backends/utils.py",
+        "src/octop_harness/backends/probe.py",
+        "src/octop_harness/backends/storage_errors.py",
+        "src/octop_harness/backends/composite.py"
+      ],
+      "dependsOn": [
+        "architecture/index.md",
+        "architecture/agent-runtime.md"
+      ],
+      "usedBy": [
+        "architecture/agent-runtime.md",
+        "business/workflow-workspace-init.md"
+      ]
+    },
+    {
+      "page": "architecture/cli.md",
+      "sourcePaths": [
+        "src/octop_harness/cli/main.py",
+        "src/octop_harness/cli/commands/init_cmd.py",
+        "src/octop_harness/cli/commands/chat.py",
+        "src/octop_harness/cli/commands/agent_cmd.py",
+        "src/octop_harness/cli/commands/config_cmd.py",
+        "src/octop_harness/cli/commands/skill.py",
+        "src/octop_harness/cli/repl/loop.py",
+        "src/octop_harness/cli/repl/slash_router.py"
+      ],
+      "dependsOn": [
+        "architecture/index.md",
+        "contracts/api/cli-and-slash.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "architecture/index.md",
+      "sourcePaths": [
+        "src/octop_harness/__init__.py",
+        "src/octop_harness/compaction.py",
+        "src/octop_harness/context_usage.py",
+        "src/octop_harness/runtime_env.py",
+        "src/octop_harness/usage.py",
+        "src/octop_harness/messages.py",
+        "src/octop_harness/mcp_client.py",
+        "src/octop_harness/providers/api.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "business/domain-models/core-entities.md",
+        "business/domain-models/index.md",
+        "overview/glossary.md",
+        "overview/system-architecture.md"
+      ]
+    },
+    {
+      "page": "architecture/memory-and-teams.md",
+      "sourcePaths": [
+        "src/octop_harness/memory/runtime.py",
+        "src/octop_harness/memory/store.py",
+        "src/octop_harness/memory/checkpoint_activity.py",
+        "src/octop_harness/memory/llm_client.py",
+        "src/octop_harness/middleware/checkpoint_backup.py",
+        "src/octop_harness/teams/processor.py",
+        "src/octop_harness/teams/inbox.py"
+      ],
+      "dependsOn": [
+        "architecture/middleware-pipeline.md",
+        "architecture/index.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "architecture/middleware-pipeline.md",
+      "sourcePaths": [
+        "src/octop_harness/middleware/tool_search.py",
+        "src/octop_harness/middleware/conversation_mode.py",
+        "src/octop_harness/middleware/filesystem_guard.py",
+        "src/octop_harness/middleware/model_router.py",
+        "src/octop_harness/middleware/pii.py",
+        "src/octop_harness/middleware/summarization_limits.py",
+        "src/octop_harness/middleware/decision.py"
+      ],
+      "dependsOn": [
+        "architecture/agent-runtime.md",
+        "architecture/index.md"
+      ],
+      "usedBy": [
+        "architecture/agent-runtime.md"
+      ]
+    },
+    {
+      "page": "architecture/module-dep-matrix.md",
+      "sourcePaths": [
+        "src/octop_harness/agent.py",
+        "src/octop_harness/manager.py",
+        "src/octop_harness/mcp.py",
+        "src/octop_harness/init.py",
+        "src/octop_harness/backends/__init__.py",
+        "src/octop_harness/llm/factory.py",
+        "src/octop_harness/protocols/__init__.py"
+      ],
+      "dependsOn": [
+        "architecture/index.md"
+      ],
+      "usedBy": [
+        "architecture/index.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/core-entities.md",
+      "sourcePaths": [
+        "src/octop_harness/config/__init__.py",
+        "src/octop_harness/request.py",
+        "src/octop_harness/registry.py",
+        "src/octop_harness/media/models.py",
+        "src/octop_harness/protocols/langgraph.py",
+        "src/octop_harness/teams/inbox.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "business/domain-models/index.md"
+      ],
+      "usedBy": [
+        "business/domain-models/index.md",
+        "business/workflow-agent-chat.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/index.md",
+      "sourcePaths": [
+        "src/octop_harness/config/__init__.py",
+        "src/octop_harness/request.py",
+        "src/octop_harness/registry.py",
+        "src/octop_harness/backends/postgres.py",
+        "src/octop_harness/backends/s3_backend.py",
+        "src/octop_harness/memory/store.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "overview/glossary.md"
+      ],
+      "usedBy": [
+        "business/index.md",
+        "business/workflow-memory-distillation.md",
+        "business/workflow-workspace-init.md",
+        "overview/business-architecture.md",
+        "overview/glossary.md"
+      ]
+    },
+    {
+      "page": "business/index.md",
+      "sourcePaths": [
+        "src/octop_harness/agent.py",
+        "src/octop_harness/manager.py",
+        "src/octop_harness/init.py",
+        "src/octop_harness/middleware/memory.py",
+        "src/octop_harness/acp/server.py",
+        ".github/workflows/release.yml"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/business-architecture.md"
+      ],
+      "usedBy": [
+        "overview/business-architecture.md"
+      ]
+    },
+    {
+      "page": "business/workflow-agent-chat.md",
+      "sourcePaths": [
+        "src/octop_harness/manager.py",
+        "src/octop_harness/agent.py",
+        "src/octop_harness/request.py",
+        "src/octop_harness/registry.py",
+        "src/octop_harness/middleware/conversation_mode.py",
+        "src/octop_harness/protocols/langgraph.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "business/workflow-memory-distillation.md",
+      "sourcePaths": [
+        "src/octop_harness/middleware/memory.py",
+        "src/octop_harness/middleware/memory_recall.py",
+        "src/octop_harness/middleware/checkpoint_backup.py",
+        "src/octop_harness/memory/runtime.py",
+        "src/octop_harness/memory/llm_client.py",
+        "src/octop_harness/memory/checkpoint_activity.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "overview/business-architecture.md"
+      ],
+      "usedBy": [
+        "architecture/memory-and-teams.md"
+      ]
+    },
+    {
+      "page": "business/workflow-workspace-init.md",
+      "sourcePaths": [
+        "src/octop_harness/cli/commands/init_cmd.py",
+        "src/octop_harness/init.py",
+        "src/octop_harness/builtin/_sync.py",
+        "src/octop_harness/builtin/templates.py",
+        "src/octop_harness/backends/workspace.py",
+        "src/octop_harness/cli/config/paths.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "contracts/api/cli-and-slash.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "contracts/api-reference.md",
+      "sourcePaths": [
+        "src/octop_harness/__init__.py",
+        "src/octop_harness/cli/main.py",
+        "src/octop_harness/cli/commands/chat.py",
+        "src/octop_harness/cli/commands/agent_cmd.py",
+        "src/octop_harness/cli/commands/config_cmd.py",
+        "src/octop_harness/cli/commands/skill.py",
+        "src/octop_harness/cli/commands/init_cmd.py",
+        "src/octop_harness/cli/commands/update.py",
+        "src/octop_harness/cli/repl/commands.py",
+        "src/octop_harness/slash/handlers.py",
+        "src/octop_harness/acp/server.py",
+        "src/octop_harness/protocols/__init__.py"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "architecture/cli.md",
+        "business/index.md"
+      ]
+    },
+    {
+      "page": "contracts/api/cli-and-slash.md",
+      "sourcePaths": [
+        "src/octop_harness/cli/main.py",
+        "src/octop_harness/cli/commands/init_cmd.py",
+        "src/octop_harness/cli/commands/chat.py",
+        "src/octop_harness/cli/commands/agent_cmd.py",
+        "src/octop_harness/cli/commands/config_cmd.py",
+        "src/octop_harness/cli/commands/skill.py",
+        "src/octop_harness/cli/commands/update.py",
+        "src/octop_harness/cli/repl/commands.py",
+        "src/octop_harness/slash/handlers.py",
+        "src/octop_harness/slash/core.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "architecture/cli.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "contracts/api/public-and-acp.md",
+      "sourcePaths": [
+        "src/octop_harness/__init__.py",
+        "src/octop_harness/agent.py",
+        "src/octop_harness/manager.py",
+        "src/octop_harness/request.py",
+        "src/octop_harness/acp/server.py",
+        "src/octop_harness/protocols/__init__.py",
+        "src/octop_harness/mcp_client.py",
+        "src/octop_harness/builtin/tools/ask_user.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "architecture/agent-runtime.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "contracts/configuration.md",
+      "sourcePaths": [
+        "src/octop_harness/config/env.py",
+        "src/octop_harness/config/__init__.py",
+        "src/octop_harness/middleware/memory.py",
+        "src/octop_harness/middleware/checkpoint_backup.py",
+        "src/octop_harness/middleware/summarization_limits.py",
+        "src/octop_harness/protocols/langgraph.py",
+        "src/octop_harness/backends/cube_sandbox.py",
+        "src/octop_harness/providers/provider_template.json",
+        "src/octop_harness/runtime_env.py",
+        "Makefile",
+        ".github/workflows/release.yml"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "architecture/memory-and-teams.md",
+        "architecture/middleware-pipeline.md",
+        "business/domain-models/core-entities.md",
+        "operations/boundary.md",
+        "operations/dev-and-test.md"
+      ]
+    },
+    {
+      "page": "contracts/error-codes.md",
+      "sourcePaths": [
+        "src/octop_harness/backends/storage_errors.py",
+        "src/octop_harness/media/http.py",
+        "src/octop_harness/media/errors.py",
+        "src/octop_harness/acp/models.py",
+        "src/octop_harness/backends/cube_sandbox.py",
+        "src/octop_harness/middleware/memory.py",
+        "src/octop_harness/request.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "integrations/index.md"
+      ],
+      "usedBy": [
+        "architecture/middleware-pipeline.md",
+        "contracts/api-reference.md",
+        "contracts/api/cli-and-slash.md",
+        "contracts/api/public-and-acp.md",
+        "contracts/configuration.md",
+        "overview/callchain-panorama.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/deepagents-core.md",
+      "sourcePaths": [
+        "src/octop_harness/agent.py",
+        "src/octop_harness/compaction.py",
+        "src/octop_harness/middleware/summarization_limits.py",
+        "src/octop_harness/protocols/langgraph.py",
+        "pyproject.toml"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "architecture/agent-runtime.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "integrations/downstream/external-clients.md",
+      "sourcePaths": [
+        "src/octop_harness/observability/langfuse.py",
+        "src/octop_harness/builtin/tools/web_fetch.py",
+        "src/octop_harness/builtin/tools/browser_use.py",
+        "src/octop_harness/builtin/tools/desktop_screenshot.py",
+        "src/octop_harness/builtin/tools/acp_runner.py",
+        "src/octop_harness/builtin/tools/ask_user.py",
+        "src/octop_harness/builtin/tools/current_time.py",
+        "src/octop_harness/builtin/tools/env_file.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "architecture/acp-server.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/llm-providers.md",
+      "sourcePaths": [
+        "src/octop_harness/llm/factory.py",
+        "src/octop_harness/llm/session_header.py",
+        "src/octop_harness/llm/http_timeout.py",
+        "src/octop_harness/decision/client.py",
+        "src/octop_harness/config/env.py",
+        "src/octop_harness/providers/provider_template.json"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "business/workflow-agent-chat.md",
+        "integrations/topology-and-mapping.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/mcp-servers.md",
+      "sourcePaths": [
+        "src/octop_harness/mcp.py",
+        "src/octop_harness/mcp_client.py",
+        "src/octop_harness/acp/client.py",
+        "src/octop_harness/acp/mcp_servers.py",
+        "src/octop_harness/runtime_env.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "contracts/api/public-and-acp.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/media-generation.md",
+      "sourcePaths": [
+        "src/octop_harness/media/providers/volcengine.py",
+        "src/octop_harness/media/providers/dashscope.py",
+        "src/octop_harness/media/providers/minimax.py",
+        "src/octop_harness/media/http.py",
+        "src/octop_harness/media/models.py",
+        "src/octop_harness/config/__init__.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "integrations/topology-and-mapping.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/object-storage.md",
+      "sourcePaths": [
+        "src/octop_harness/backends/s3_backend.py",
+        "src/octop_harness/backends/cos_backend.py",
+        "src/octop_harness/backends/oss_backend.py",
+        "src/octop_harness/backends/obs_backend.py",
+        "src/octop_harness/backends/cloud_storage_base.py",
+        "src/octop_harness/backends/storage_errors.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "architecture/backends-and-storage.md"
+      ],
+      "usedBy": [
+        "architecture/backends-and-storage.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/postgres.md",
+      "sourcePaths": [
+        "src/octop_harness/backends/postgres.py",
+        "src/octop_harness/backends/cube_sandbox.py",
+        "src/octop_harness/backends/cube_workspace.py",
+        "src/octop_harness/memory/checkpoint_activity.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "architecture/backends-and-storage.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "integrations/downstream/sandbox-backends.md",
+      "sourcePaths": [
+        "src/octop_harness/backends/docker_sandbox.py",
+        "src/octop_harness/backends/cube_sandbox.py",
+        "src/octop_harness/backends/cube_workspace.py",
+        "src/octop_harness/backends/opensandbox_sandbox.py",
+        "src/octop_harness/backends/bwrap_shell.py",
+        "src/octop_harness/backends/local_shell.py",
+        "src/octop_harness/runtime_env.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "architecture/backends-and-storage.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "integrations/downstream/web-search.md",
+      "sourcePaths": [
+        "src/octop_harness/builtin/tools/web_search/_registry.py",
+        "src/octop_harness/builtin/tools/web_search/deepseek.py",
+        "src/octop_harness/builtin/tools/web_search/yuanbao.py",
+        "src/octop_harness/builtin/tools/web_search/you.py",
+        "src/octop_harness/builtin/tools/web_search/searchfree.py",
+        "src/octop_harness/builtin/tools/web_search/tavily.py",
+        "src/octop_harness/builtin/tools/web_search/brave.py",
+        "src/octop_harness/builtin/tools/web_search/google.py",
+        "src/octop_harness/builtin/tools/web_search/kimi.py"
+      ],
+      "dependsOn": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md"
+      ],
+      "usedBy": [
+        "integrations/topology-and-mapping.md"
+      ]
+    },
+    {
+      "page": "integrations/index.md",
+      "sourcePaths": [
+        "src/octop_harness/agent.py",
+        "src/octop_harness/manager.py",
+        "src/octop_harness/mcp.py",
+        "src/octop_harness/llm/factory.py",
+        "src/octop_harness/builtin/tools/web_search/_registry.py",
+        "src/octop_harness/media/registry.py",
+        "src/octop_harness/backends/__init__.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "architecture/backends-and-storage.md",
+        "overview/system-architecture.md"
+      ]
+    },
+    {
+      "page": "integrations/topology-and-mapping.md",
+      "sourcePaths": [
+        "src/octop_harness/request.py",
+        "src/octop_harness/builtin/tools/media_generation.py",
+        "src/octop_harness/media/models.py",
+        "src/octop_harness/mcp.py",
+        "src/octop_harness/llm/session_header.py",
+        "src/octop_harness/middleware/conversation_mode.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md",
+        "integrations/index.md"
+      ],
+      "usedBy": [
+        "contracts/api-reference.md",
+        "integrations/index.md",
+        "overview/callchain-panorama.md"
+      ]
+    },
+    {
+      "page": "operations/boundary.md",
+      "sourcePaths": [
+        "src/octop_harness/protocols/__init__.py",
+        "src/octop_harness/plugins/loader.py",
+        "src/octop_harness/builtin/_sync.py",
+        "src/octop_harness/runtime_env.py",
+        "src/octop_harness/cli/config/loader.py",
+        "src/octop_harness/providers/provider_template.json"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": [
+        "operations/deployment-and-runtime.md",
+        "operations/pitfalls-and-adr.md",
+        "operations/runbook-and-observability.md"
+      ]
+    },
+    {
+      "page": "operations/deployment-and-runtime.md",
+      "sourcePaths": [
+        "Makefile",
+        "pyproject.toml",
+        ".github/workflows/release.yml",
+        ".github/workflows/ci.yml",
+        ".github/workflows/auto-tag-on-release.yml",
+        "src/octop_harness/cli/commands/init_cmd.py",
+        "src/octop_harness/runtime_env.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "contracts/configuration.md"
+      ],
+      "usedBy": [
+        "contracts/configuration.md",
+        "operations/dev-and-test.md"
+      ]
+    },
+    {
+      "page": "operations/dev-and-test.md",
+      "sourcePaths": [
+        "Makefile",
+        "pyproject.toml",
+        ".github/workflows/ci.yml",
+        ".github/workflows/release.yml",
+        "src/octop_harness/agent.py",
+        "src/octop_harness/backends/postgres.py",
+        "tests/test_agent.py",
+        "tests/test_web_search_tools.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "contracts/api/cli-and-slash.md",
+        "operations/boundary.md",
+        "operations/pitfalls-and-adr.md"
+      ]
+    },
+    {
+      "page": "operations/pitfalls-and-adr.md",
+      "sourcePaths": [
+        "src/octop_harness/middleware/bootstrap.py",
+        "src/octop_harness/backends/s3_backend.py",
+        "src/octop_harness/middleware/peer.py",
+        "src/octop_harness/middleware/model_router.py",
+        "src/octop_harness/llm/invoke_helpers.py",
+        "src/octop_harness/config/__init__.py",
+        "src/octop_harness/memory/llm_client.py",
+        "src/octop_harness/subagents/loader.py",
+        "src/octop_harness/backends/obs_backend.py",
+        "src/octop_harness/agent.py"
+      ],
+      "dependsOn": [
+        "INDEX.md",
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "architecture/module-dep-matrix.md",
+        "contracts/error-codes.md",
+        "operations/runbook-and-observability.md"
+      ]
+    },
+    {
+      "page": "operations/runbook-and-observability.md",
+      "sourcePaths": [
+        "src/octop_harness/observability/logging.py",
+        "src/octop_harness/observability/langfuse.py",
+        "src/octop_harness/middleware/memory.py",
+        "src/octop_harness/middleware/checkpoint_backup.py",
+        "src/octop_harness/context_usage.py",
+        "src/octop_harness/backends/probe.py",
+        "src/octop_harness/backends/storage_errors.py"
+      ],
+      "dependsOn": [
+        "contracts/error-codes.md",
+        "contracts/configuration.md"
+      ],
+      "usedBy": [
+        "business/workflow-memory-distillation.md",
+        "contracts/error-codes.md",
+        "operations/deployment-and-runtime.md"
+      ]
+    },
+    {
+      "page": "overview/business-architecture.md",
+      "sourcePaths": [
+        "src/octop_harness/agent.py",
+        "src/octop_harness/manager.py",
+        "src/octop_harness/init.py",
+        "src/octop_harness/middleware/memory.py",
+        "src/octop_harness/security/models.py",
+        "src/octop_harness/request.py"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "overview/callchain-panorama.md",
+      "sourcePaths": [
+        "src/octop_harness/agent.py",
+        "src/octop_harness/manager.py",
+        "src/octop_harness/protocols/langgraph.py",
+        "src/octop_harness/llm/factory.py",
+        "src/octop_harness/mcp.py",
+        "src/octop_harness/middleware/memory.py"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "overview/glossary.md",
+      "sourcePaths": [
+        "src/octop_harness/config/__init__.py",
+        "src/octop_harness/request.py",
+        "src/octop_harness/registry.py",
+        "src/octop_harness/protocols/langgraph.py",
+        "src/octop_harness/backends/workspace.py"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "overview/system-architecture.md",
+      "sourcePaths": [
+        "src/octop_harness/agent.py",
+        "src/octop_harness/manager.py",
+        "src/octop_harness/backends/__init__.py",
+        "src/octop_harness/protocols/__init__.py",
+        "src/octop_harness/config/__init__.py",
+        "src/octop_harness/middleware/runtime.py"
+      ],
+      "dependsOn": [
+        "INDEX.md"
+      ],
+      "usedBy": []
+    }
+  ],
+  "directoryCoverage": [
+    {
+      "sourceDir": "src/octop_harness",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/acp",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/backends",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/builtin",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/builtin/agents",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/builtin/md_files",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/builtin/skills",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/builtin/tools",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/cli",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/cli/agents",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/cli/commands",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/cli/config",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/cli/providers",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/cli/repl",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/cli/ui",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/config",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/decision",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/llm",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/media",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/media/providers",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/memory",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/middleware",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/observability",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/plugins",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/protocols",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/providers",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/providers/logos",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/security",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/security/tool_guard",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/skills",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/slash",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/subagents",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "src/octop_harness/teams",
+      "mappedIn": "architecture/index.md"
+    },
+    {
+      "sourceDir": "examples/",
+      "mappedIn": "architecture/index.md + operations/boundary.md"
+    },
+    {
+      "sourceDir": "multi_agent_demo/",
+      "mappedIn": "architecture/index.md + operations/boundary.md"
+    },
+    {
+      "sourceDir": "scripts/",
+      "mappedIn": "architecture/index.md + operations/boundary.md"
+    },
+    {
+      "sourceDir": "tests/",
+      "mappedIn": "architecture/index.md + operations/boundary.md"
+    },
+    {
+      "sourceDir": "assets/",
+      "mappedIn": "architecture/index.md + operations/boundary.md"
+    },
+    {
+      "sourceDir": ".github/workflows/",
+      "mappedIn": "architecture/index.md + operations/boundary.md"
+    }
+  ],
+  "verification": {
+    "passed": true,
+    "unresolvedRefs": 0,
+    "truncatedPages": 0,
+    "duplicatePairs": 0,
+    "maxJaccard": 0.085,
+    "pathLineRefsChecked": 1390,
+    "pathLineRefsOutOfBounds": 0,
+    "gates": {
+      "G1_header_human_and_meta": "PASS",
+      "G2_coverage_and_contracts": "PASS",
+      "G3_closure_and_anchoring": "PASS",
+      "G4_depth_dedup_and_lang": "PASS",
+      "G5_mermaid_safety": "PASS"
+    }
+  }
+}
