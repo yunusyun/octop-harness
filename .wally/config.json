@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "make publish",
+    "guide": "",
+    "verify": "",
+    "rollback": "",
+    "readiness": "pending",
+    "gaps": [
+      "No post-deploy verification (verify) command is defined in the scanned files; release.yml only runs make test before building, not a deploy check.",
+      "No rollback (rollback) command or procedure is defined in the scanned files; PyPI releases are immutable and cannot be re-uploaded or reverted."
+    ]
+  },
+  "it": {
+    "command": "make test",
+    "guide": "",
+    "success_criteria": "make test exits 0 (pytest suite with coverage passes). PR CI also gates make lint and make typecheck; the full ship bar is make all (format + lint + typecheck + test) green.",
+    "readiness": "ready",
+    "gaps": []
+  }
+}
