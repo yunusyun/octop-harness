@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "make publish",
+    "guide": "",
+    "verify": "",
+    "rollback": "",
+    "readiness": "pending",
+    "gaps": [
+      "No rollback command or procedure exists in the scanned files: PyPI releases are immutable and cannot be re-published under the same version; the only recovery path is a fix-forward hotfix/* branch merged to main with a new v* tag.",
+      "No post-deploy / effective-version verification command exists in the scanned files (no health check, install verification, or version assertion). The Release workflow only runs `make test` before building, which is a pre-publish gate, not a deployment check.",
+      "No deployment baseline, rollout scope, or deployment guide is defined. This repository is a Python library published to PyPI (environment: pypi; credential: secrets.PYPI_API_TOKEN / PYPI_TOKEN), not a service deployed to a runtime environment."
+    ]
+  },
+  "it": {
+    "command": "make all",
+    "guide": "",
+    "success_criteria": "make all is green: ruff check + ruff format --check, mypy --strict src, and pytest with coverage all pass. On pull_request the CI quality job (ubuntu-latest, Python 3.12) runs make install, make lint, make typecheck and make test and must pass. Tests mock third-party SDKs and require no external credentials.",
+    "readiness": "ready",
+    "gaps": []
+  }
+}
