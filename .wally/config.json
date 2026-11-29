@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "make publish",
+    "guide": "",
+    "verify": "make test",
+    "rollback": "",
+    "readiness": "ready",
+    "gaps": []
+  },
+  "it": {
+    "command": "make all",
+    "guide": "",
+    "success_criteria": "make all is green (format + lint + typecheck + test); the CI quality job passes make lint, make typecheck and make test (pytest --cov=octop_harness --cov-report=term-missing) on Python 3.12, and the classified-memory-contract job passes.",
+    "readiness": "ready",
+    "gaps": []
+  }
+}
